@@ -107,7 +107,7 @@ class PayrollSystem(QWidget):
         layout.addWidget(self.rate_input)
         layout.addWidget(QLabel("Enter Position:"))
         layout.addWidget(self.position_input)
-        layout.addWidget(QLabel("Enter Benefits Details:"))
+        layout.addWidget(QLabel("Enter Other details:"))
         layout.addWidget(self.benefits_input)
 
         save_btn = QPushButton("Save Employee Records")
